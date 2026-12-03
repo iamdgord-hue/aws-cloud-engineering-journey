@@ -1,0 +1,27 @@
+AWS Cloud Engineering Learning Journey
+Week 01: Getting Started
+Date: December 3, 2026
+
+Learning Objectives
+Understand Git and GitHub.
+Learn version control.
+Set up my development environment.
+Begin documenting my AWS learning journey.
+What I Have Learned
+What GitHub is and how it works.
+What repositories are.
+How Git tracks changes.
+How to create commits.
+How to publish a repository online.
+Practical Activities
+Created a GitHub account.
+Installed GitHub Desktop.
+Created my first repository.
+Published my repository publicly.
+Next Learning Goals
+Linux fundamentals.
+Computer networking.
+AWS Cloud fundamentals.
+Cloud security basics.
+Progress
+Completed initial GitHub setup.
